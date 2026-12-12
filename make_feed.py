@@ -12,9 +12,9 @@ from xml.sax.saxutils import escape
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# ---- PLACEHOLDERS: confirm with user before publishing ----
-OWNER_EMAIL = "TODO-OWNER-EMAIL@example.com"   # TODO: user's public email (Apple/小宇宙 verification mails go here)
-BASE_URL = "https://rapid-walrus-12.github.io/banye-xianxu-podcast"  # TODO: confirm repo name
+# ---- Confirmed by user 2026-12-12 ----
+OWNER_EMAIL = "15498878@qq.com"   # user's public email (Apple/小宇宙 verification mails go here)
+BASE_URL = "https://rapid-walrus-12.github.io/banye-xianxu-podcast"
 
 SHOW = {
     "title": "半夜闲叙·睡前小故事",
