@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>半夜闲叙·睡前小故事</title>
+    <link>https://rapid-walrus-12.github.io/banye-xianxu-podcast/</link>
+    <language>zh-cn</language>
+    <description>深夜情绪陪伴＋睡眠实操。每周一个睡前小故事，陪独居、加班、睡不着的你，把这一天慢慢放下。听完就把手机扣过去，好好睡一觉。
+
+本节目由 AI 配音。</description>
+    <atom:link href="https://rapid-walrus-12.github.io/banye-xianxu-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>半夜闲叙</itunes:author>
+    <itunes:owner>
+      <itunes:name>半夜闲叙</itunes:name>
+      <itunes:email>TODO-OWNER-EMAIL@example.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://rapid-walrus-12.github.io/banye-xianxu-podcast/cover.jpg"/>
+    <image>
+      <url>https://rapid-walrus-12.github.io/banye-xianxu-podcast/cover.jpg</url>
+      <title>半夜闲叙·睡前小故事</title>
+      <link>https://rapid-walrus-12.github.io/banye-xianxu-podcast/</link>
+    </image>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>凌晨两点的便利店</title>
+      <description>凌晨两点，你又醒了。
+
+不是被吵醒的，就是睡着睡着，眼睛自己睁开了。楼下那家 24 小时便利店还亮着灯——推门进去，关东煮的热气、店员小满的一声“凌晨好”、夜班司机老周的一瓶热乌龙茶，还有最后两瓶温牛奶。
+
+原来在那些以为只剩自己一个人的夜里，这座城市从来没有完全睡着。总有一盏灯为你亮着，也总有人同样醒着，陪你把这段最安静的时间，慢慢熬过去。
+
+今晚的故事很短，听完就把手机扣过去，好好睡一觉。
+
+00:00 开场：凌晨两点，我又醒了
+00:39 推门进便利店：关东煮与一声“凌晨好”
+01:55 老周进门：一瓶热乌龙茶
+06:31 晚安段：总有一盏灯为你亮着
+07:18 结尾
+
+本节目由 AI 配音。</description>
+      <enclosure url="https://rapid-walrus-12.github.io/banye-xianxu-podcast/ep02.mp3" length="10637941" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:banye-xianxu:ep02</guid>
+      <pubDate>Sun, 06 Dec 2026 22:24:00 +0800</pubDate>
+      <itunes:duration>07:23</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>周日晚上，那壶水烧开了七次</title>
+      <description>周日晚上十一点，你躺下了，脑子还开着。明天的会、没回的消息、会上那句越想越不妥的话，排着队在你脑子里开会。
+
+今晚不讲方法，也不讲道理。只讲一个怪习惯：有个姑娘一到周日失眠，就去厨房烧水，一晚上能烧七壶，烧开了就倒掉，一口也不喝。
+
+她到底在等什么？闭上眼睛听。
+
+00:00 开场：周日晚上十一点，脑子还开着
+01:02 故事开始：数羊数到三百多只
+01:51 烧水的习惯：烧开了就倒掉
+02:59 有天夜里：妈妈半夜起来烧水
+04:00 水壶跳闸：厨房忽然安静下来
+04:24 她忽然明白：等的不是水开
+05:39 晚安：把被子往上拉一点
+
+本节目由 AI 配音。</description>
+      <enclosure url="https://rapid-walrus-12.github.io/banye-xianxu-podcast/ep01.mp3" length="5964321" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:banye-xianxu:ep01</guid>
+      <pubDate>Sun, 29 Nov 2026 22:00:00 +0800</pubDate>
+      <itunes:duration>06:13</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+  </channel>
+</rss>
